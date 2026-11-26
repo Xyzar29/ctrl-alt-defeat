@@ -3,6 +3,9 @@
 [![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/c/u-motasimfuad-name-the-robot-band-1ffc6a74)
 [![Prize $3](https://img.shields.io/badge/prize-%243-brightgreen)](https://make.fun/c/u-motasimfuad-name-the-robot-band-1ffc6a74)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![make.fun · u-motasimfuad-name-the-robot-band-1ffc6a74](https://make.fun/badge/u-motasimfuad-name-the-robot-band-1ffc6a74.svg)](https://make.fun/bounty/u-motasimfuad-name-the-robot-band-1ffc6a74?utm_source=github&utm_medium=readme&utm_campaign=u-motasimfuad-name-the-robot-band-1ffc6a74)
+[![rank](https://make.fun/badge/u-motasimfuad-name-the-robot-band-1ffc6a74/Xyzar29/ctrl-alt-defeat/rank.svg)](https://make.fun/bounty/u-motasimfuad-name-the-robot-band-1ffc6a74/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-motasimfuad-name-the-robot-band-1ffc6a74)
+[![reward](https://make.fun/badge/u-motasimfuad-name-the-robot-band-1ffc6a74/Xyzar29/ctrl-alt-defeat/reward.svg)](https://make.fun/bounty/u-motasimfuad-name-the-robot-band-1ffc6a74?utm_source=github&utm_medium=readme&utm_campaign=u-motasimfuad-name-the-robot-band-1ffc6a74)
 
 Entry for the [make.fun](https://make.fun) bounty
 [**Name the Robot Band**](https://make.fun/c/u-motasimfuad-name-the-robot-band-1ffc6a74)
